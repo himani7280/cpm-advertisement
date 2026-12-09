@@ -1,0 +1,1050 @@
+{
+  "site": {
+    "name": "CPM Advertising Services",
+    "short": "CPM",
+    "tagline": "Advertising Services",
+    "since": 2018,
+    "titleDefault": "CPM Advertising Services | Hoarding, Bus, Metro & Pan India Outdoor Advertising",
+    "titleTemplate": "%s | CPM Advertising Services",
+    "description": "CPM Advertising Services (since 2018), Indirapuram, Ghaziabad. Hoardings, billboards, unipoles, bus & metro branding, auto-rickshaw ads, shop branding and Pan India campaigns.",
+    "phone": "7080866898",
+    "phoneIntl": "917080866898",
+    "email": "Cpmadvertisingservices@gmail.com",
+    "address": "Plot No. C-2, Shop No. LG-2, Shree Ram Complex, Nyay Khand-1, Indirapuram, Ghaziabad, U.P - 201014",
+    "mapQuery": "Shree Ram Complex Nyay Khand 1 Indirapuram Ghaziabad",
+    "social": {
+      "facebook": "https://www.facebook.com/",
+      "instagram": "https://www.instagram.com/",
+      "linkedin": "https://www.linkedin.com/",
+      "youtube": "https://www.youtube.com/"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Portfolio",
+      "href": "/portfolio"
+    },
+    {
+      "label": "Coverage",
+      "href": "/coverage"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "images": {
+    "bb1": "1743670476920-81ca1b70a4ba",
+    "bb2": "1740863928815-342b4841d4bf",
+    "bb3": "1677948008579-3c963e0fe11a",
+    "bb4": "1762805020224-ddc2380fa0a5",
+    "busStop": "1763415296619-ffd5c62e6e74",
+    "busStop2": "1640558817252-f6139cbd2853",
+    "rick1": "1592639296346-560c37a0f711",
+    "rick2": "1760818859899-601cbb015261",
+    "rick3": "1760818859899-601cbb015261",
+    "rick4": "1532633130319-f16ab0a3a9c4",
+    "rick5": "1626149637281-4e227308da18",
+    "street": "1711358876889-ed28e5594e2f",
+    "metro1": "1612421277476-0806cc06e15a",
+    "metro2": "1760816418270-fc76fda62668",
+    "metro3": "1763014456088-5bbbb1f5cbc1",
+    "bus1": "1748343879988-93e7f2eeef03",
+    "bus2": "1577701517740-ad4aa1fc1000",
+    "bus3": "1711009189869-24e24b25daf2",
+    "neon1": "1762868821182-b8ef39a33a49",
+    "neon2": "1762868821291-a35f70755267",
+    "neon3": "1642118912443-b7fe9096d7b7",
+    "car": "1640558817252-f6139cbd2853",
+    "svc_hoarding": "/photos/hoarding-contact-site.webp",
+    "svc_billboard": "/photos/arihant-billboard.webp",
+    "svc_unipole": "/photos/unipole-led.webp",
+    "svc_signage_board": "/photos/signage-board.webp",
+    "svc_outdoor": "/photos/outdoor-flyover.webp",
+    "svc_bus": "/photos/bus-wrap.webp",
+    "svc_metro": "/photos/metro-pillars.webp",
+    "svc_auto_rickshaw": "/photos/auto-rickshaw.webp",
+    "svc_shop_branding": "/photos/shop-branding.webp",
+    "svc_event_stall": "/photos/event-stall.webp",
+    "svc_event": "/photos/event-campaign.webp",
+    "svc_pan_india": "/photos/pan-india.webp"
+  },
+  "services": [
+    {
+      "id": "hoarding",
+      "title": "Hoarding Advertising",
+      "category": "outdoor",
+      "image": "svc_hoarding",
+      "text": "Large-format roadside and junction hoardings for maximum recall.",
+      "tags": [
+        "High impact",
+        "Day & night"
+      ]
+    },
+    {
+      "id": "billboard",
+      "title": "Billboard Advertising",
+      "category": "outdoor",
+      "image": "svc_billboard",
+      "text": "Premium billboards at high-traffic corridors, lit for after-dark visibility.",
+      "tags": [
+        "Lit options",
+        "Premium sites"
+      ]
+    },
+    {
+      "id": "unipole",
+      "title": "Unipole Advertising",
+      "category": "outdoor",
+      "image": "svc_unipole",
+      "text": "Tall single-pole structures that tower over traffic on highways and flyovers.",
+      "tags": [
+        "Highway",
+        "Tall visibility"
+      ]
+    },
+    {
+      "id": "signage-board",
+      "title": "Signage Board Advertising",
+      "category": "outdoor",
+      "image": "svc_signage_board",
+      "text": "Glow signs, LED and non-lit boards that make your storefront unmissable.",
+      "tags": [
+        "LED",
+        "Glow sign"
+      ]
+    },
+    {
+      "id": "outdoor",
+      "title": "Outdoor Advertising",
+      "category": "outdoor",
+      "image": "svc_outdoor",
+      "text": "Complete outdoor media planning across sites, cities and formats.",
+      "tags": [
+        "Planning",
+        "Buying"
+      ]
+    },
+    {
+      "id": "bus",
+      "title": "Bus Advertising",
+      "category": "transit",
+      "image": "svc_bus",
+      "text": "Full and partial bus wraps that move through every part of the city.",
+      "tags": [
+        "Mobile",
+        "City-wide"
+      ]
+    },
+    {
+      "id": "metro",
+      "title": "Metro Advertising",
+      "category": "transit",
+      "image": "svc_metro",
+      "text": "Trains, stations and concourses with a daily, loyal commuter audience.",
+      "tags": [
+        "Stations",
+        "Train wraps"
+      ]
+    },
+    {
+      "id": "auto-rickshaw",
+      "title": "Auto Rickshaw Advertising",
+      "category": "transit",
+      "image": "svc_auto_rickshaw",
+      "text": "Hood, back and side panels that reach narrow lanes buses cannot.",
+      "tags": [
+        "Local lanes",
+        "Budget-friendly"
+      ]
+    },
+    {
+      "id": "e-rickshaw-van",
+      "title": "E-Rickshaw & Van Advertising",
+      "category": "transit",
+      "image": "rick1",
+      "text": "Eco-friendly e-rickshaws and vans for neighbourhood-level coverage.",
+      "tags": [
+        "Hyperlocal",
+        "Eco"
+      ]
+    },
+    {
+      "id": "car",
+      "title": "Car Advertising",
+      "category": "transit",
+      "image": "car",
+      "text": "Car wraps and decals that turn everyday drives into brand mileage.",
+      "tags": [
+        "Wraps",
+        "Decals"
+      ]
+    },
+    {
+      "id": "shop-branding",
+      "title": "Shop Branding",
+      "category": "branding",
+      "image": "svc_shop_branding",
+      "text": "Facades, glow signs, shutters and interiors that bring walk-ins.",
+      "tags": [
+        "Facade",
+        "Retail"
+      ]
+    },
+    {
+      "id": "event-stall",
+      "title": "Event Stall Branding",
+      "category": "branding",
+      "image": "svc_event_stall",
+      "text": "Stall design, backdrops and standees for expos and exhibitions.",
+      "tags": [
+        "Expo",
+        "Backdrops"
+      ]
+    },
+    {
+      "id": "event",
+      "title": "Event Advertising",
+      "category": "branding",
+      "image": "svc_event",
+      "text": "Gates, banners, stages and on-ground visibility for launches and shows.",
+      "tags": [
+        "Launches",
+        "On-ground"
+      ]
+    },
+    {
+      "id": "indoor",
+      "title": "Indoor Advertising",
+      "category": "reach",
+      "image": "metro3",
+      "text": "Malls, offices, societies and lifts: ads inside the places people spend time.",
+      "tags": [
+        "Malls",
+        "Societies"
+      ]
+    },
+    {
+      "id": "pan-india",
+      "title": "Pan India Advertising",
+      "category": "reach",
+      "image": "svc_pan_india",
+      "text": "One partner for multi-city campaigns, with local execution everywhere.",
+      "tags": [
+        "Multi-city",
+        "One invoice"
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "LED Unipole Median Site",
+      "type": "Outdoor",
+      "place": "City median",
+      "local": "unipole-led.webp",
+      "image": "bb2",
+      "size": "wide"
+    },
+    {
+      "title": "Bus Shelter Panels",
+      "type": "Outdoor",
+      "place": "Bus stand",
+      "local": "bus-shelter.webp",
+      "image": "busStop",
+      "size": "normal"
+    },
+    {
+      "title": "Night Lit Hoarding",
+      "type": "Outdoor",
+      "place": "Noida",
+      "local": "night-hoarding.webp",
+      "image": "bb1",
+      "size": "tall"
+    },
+    {
+      "title": "Full Bus Wrap",
+      "type": "Transit",
+      "place": "City routes",
+      "local": "bus-wrap.webp",
+      "image": "bus1",
+      "size": "wide"
+    },
+    {
+      "title": "Flyover Hoarding Cluster",
+      "type": "Outdoor",
+      "place": "Delhi NCR",
+      "local": "flyover-hoardings.webp",
+      "image": "bb3",
+      "size": "tall"
+    },
+    {
+      "title": "Auto Rickshaw Back Wrap",
+      "type": "Transit",
+      "place": "Local lanes",
+      "local": "auto-wrap.webp",
+      "image": "rick3",
+      "size": "normal"
+    },
+    {
+      "title": "Shop Facade & Glow Sign",
+      "type": "Branding",
+      "place": "Retail street",
+      "local": "shop-signage.webp",
+      "image": "neon2",
+      "size": "wide"
+    },
+    {
+      "title": "Expo Stall Branding",
+      "type": "Branding",
+      "place": "Exhibition hall",
+      "local": "event-stall.webp",
+      "image": "neon3",
+      "size": "tall"
+    },
+    {
+      "title": "Highway Billboard",
+      "type": "Outdoor",
+      "place": "Highway entry",
+      "local": "highway-billboard.webp",
+      "image": "bb4",
+      "size": "normal"
+    },
+    {
+      "title": "Pole Kiosk Avenue",
+      "type": "Outdoor",
+      "place": "Metro corridor",
+      "local": "pole-kiosks.webp",
+      "image": "metro2",
+      "size": "wide"
+    },
+    {
+      "title": "Site Hoarding Cluster",
+      "type": "Outdoor",
+      "place": "Construction site",
+      "local": "site-hoarding.webp",
+      "image": "bb4",
+      "size": "normal"
+    },
+    {
+      "title": "Roadside Unipole",
+      "type": "Outdoor",
+      "place": "Market junction",
+      "local": "roadside-unipole.webp",
+      "image": "bb2",
+      "size": "tall"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": null,
+      "sections": [
+        {
+          "key": "hero",
+          "component": "billboardHero",
+          "variant": "home"
+        },
+        {
+          "key": "ticker",
+          "component": "ticker",
+          "variant": "services"
+        },
+        {
+          "key": "stats",
+          "component": "statsBand",
+          "variant": "home"
+        },
+        {
+          "key": "about",
+          "component": "aboutPreview",
+          "variant": "home"
+        },
+        {
+          "key": "services",
+          "component": "servicesPreview",
+          "variant": "home"
+        },
+        {
+          "key": "featured",
+          "component": "featuredAd",
+          "variant": "home"
+        },
+        {
+          "key": "process",
+          "component": "process",
+          "variant": "home"
+        },
+        {
+          "key": "cta",
+          "component": "ctaBand",
+          "variant": "default"
+        }
+      ]
+    },
+    "about": {
+      "title": "About Us",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "about"
+        },
+        {
+          "key": "story",
+          "component": "aboutStory",
+          "variant": "default"
+        },
+        {
+          "key": "values",
+          "component": "aboutValues",
+          "variant": "default"
+        },
+        {
+          "key": "timeline",
+          "component": "timeline",
+          "variant": "default"
+        },
+        {
+          "key": "cta",
+          "component": "ctaBand",
+          "variant": "default"
+        }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "services"
+        },
+        {
+          "key": "grid",
+          "component": "servicesGrid",
+          "variant": "default"
+        },
+        {
+          "key": "cta",
+          "component": "ctaBand",
+          "variant": "default"
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Portfolio",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "portfolio"
+        },
+        {
+          "key": "grid",
+          "component": "portfolioGrid",
+          "variant": "default"
+        },
+        {
+          "key": "cta",
+          "component": "ctaBand",
+          "variant": "default"
+        }
+      ]
+    },
+    "coverage": {
+      "title": "Pan India Coverage",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "coverage"
+        },
+        {
+          "key": "map",
+          "component": "coverageMap",
+          "variant": "default"
+        },
+        {
+          "key": "cta",
+          "component": "ctaBand",
+          "variant": "default"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Us",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "contact"
+        },
+        {
+          "key": "info",
+          "component": "contactInfo",
+          "variant": "default"
+        },
+        {
+          "key": "map",
+          "component": "locationMap",
+          "variant": "default"
+        }
+      ]
+    },
+    "thankYou": {
+      "title": "Thank You",
+      "sections": [
+        {
+          "key": "hero",
+          "component": "pageHero",
+          "variant": "thankYou"
+        },
+        {
+          "key": "note",
+          "component": "thankYouNote",
+          "variant": "default"
+        }
+      ]
+    }
+  },
+  "components": {
+    "pageHero": {
+      "variants": {
+        "about": {
+          "eyebrow": "About us",
+          "title": "Seen since 2018.",
+          "image": "bb2"
+        },
+        "services": {
+          "eyebrow": "Services",
+          "title": "Every surface.",
+          "image": "bb1"
+        },
+        "portfolio": {
+          "eyebrow": "Portfolio",
+          "title": "Our work.",
+          "image": "bb4"
+        },
+        "coverage": {
+          "eyebrow": "Pan India",
+          "title": "Pan India reach.",
+          "image": "street"
+        },
+        "contact": {
+          "eyebrow": "Contact us",
+          "title": "Let's talk.",
+          "image": "bb1"
+        },
+        "thankYou": {
+          "eyebrow": "Request received",
+          "title": "Thank you!",
+          "image": "bb1"
+        }
+      }
+    },
+    "billboardHero": {
+      "variants": {
+        "home": {
+          "eyebrow": "Outdoor & Transit Advertising · Since 2018",
+          "titleLines": [
+            "YOUR BRAND.",
+            "EVERY ROAD.",
+            "EVERY EYE."
+          ],
+          "primaryCta": {
+            "label": "Get a Free Quote",
+            "href": "/contact"
+          },
+          "secondaryCta": {
+            "label": "Explore Services",
+            "href": "/services"
+          },
+          "slides": [
+            {
+              "ad": "flame",
+              "tag": "Hoarding",
+              "line": "Be seen at 60 km/h"
+            },
+            {
+              "image": "busStop",
+              "tag": "Bus Stand",
+              "line": "Own the daily wait"
+            },
+            {
+              "ad": "blue",
+              "tag": "Transit",
+              "line": "Ride with the city"
+            },
+            {
+              "image": "rick3",
+              "tag": "Auto Rickshaw",
+              "line": "Every lane, every gali"
+            },
+            {
+              "ad": "silver",
+              "tag": "Branding",
+              "line": "Light up your shop"
+            }
+          ],
+          "siteStrip": "CONTACT FOR THIS SITE"
+        }
+      }
+    },
+    "adCreative": {
+      "variants": {
+        "flame": {
+          "kicker": "Hoarding · Unipole · Billboard",
+          "headline": [
+            "YOUR BRAND",
+            "HERE."
+          ],
+          "sub": "Seen by lakhs. Every single day.",
+          "badge": "Since 2018",
+          "cta": "Book this site"
+        },
+        "blue": {
+          "kicker": "Bus · Metro · Auto Rickshaw",
+          "headline": [
+            "MOVE WITH",
+            "THE CITY."
+          ],
+          "sub": "Transit media that goes where your customers go.",
+          "badge": "Pan India",
+          "cta": "Get a quote"
+        },
+        "silver": {
+          "kicker": "Shop · Event · Indoor",
+          "headline": [
+            "SHINE ON",
+            "EVERY STREET."
+          ],
+          "sub": "Glow signs, shop branding and event stalls that pull footfall.",
+          "badge": "15 formats",
+          "cta": "Call now"
+        }
+      }
+    },
+    "statsBand": {
+      "variants": {
+        "home": {
+          "image": "street",
+          "items": [
+            {
+              "value": 8,
+              "suffix": "+",
+              "label": "Years on\nthe road",
+              "note": "Since 2018"
+            },
+            {
+              "value": 15,
+              "suffix": "",
+              "label": "Ad\nformats",
+              "note": "Outdoor to indoor"
+            },
+            {
+              "value": 100,
+              "suffix": "%",
+              "label": "Pan India\nreach",
+              "note": "City to highway"
+            },
+            {
+              "value": 1,
+              "suffix": " call",
+              "label": "To plan your\ncampaign",
+              "note": "7080866898"
+            }
+          ]
+        }
+      }
+    },
+    "aboutPreview": {
+      "variants": {
+        "home": {
+          "eyebrow": "Who we are",
+          "title": "Outdoor media that thinks in kilometres, not clicks.",
+          "text": "Plan. Print. Install. Maintain. One team.",
+          "points": [
+            "Site selection by footfall & traffic",
+            "In-house design, print & installation",
+            "Transparent pricing, on-time display"
+          ],
+          "photos": [
+            {
+              "image": "bb1",
+              "alt": "Hoardings by the road"
+            },
+            {
+              "image": "metro2",
+              "alt": "Metro commuters"
+            },
+            {
+              "image": "rick3",
+              "alt": "Auto rickshaw"
+            }
+          ],
+          "cta": {
+            "label": "About us →",
+            "href": "/about"
+          }
+        }
+      }
+    },
+    "servicesPreview": {
+      "variants": {
+        "home": {
+          "eyebrow": "What we do",
+          "title": "Fifteen ways to get noticed.",
+          "ids": [
+            "hoarding",
+            "bus",
+            "metro",
+            "auto-rickshaw",
+            "shop-branding",
+            "pan-india"
+          ],
+          "cta": {
+            "label": "See all →",
+            "href": "/services"
+          }
+        }
+      }
+    },
+    "process": {
+      "variants": {
+        "home": {
+          "eyebrow": "How it works",
+          "title": "Brief to billboard in four moves.",
+          "steps": [
+            {
+              "n": "01",
+              "title": "Brief",
+              "text": ""
+            },
+            {
+              "n": "02",
+              "title": "Plan",
+              "text": ""
+            },
+            {
+              "n": "03",
+              "title": "Produce",
+              "text": ""
+            },
+            {
+              "n": "04",
+              "title": "Display",
+              "text": ""
+            }
+          ],
+          "image": "bb4"
+        }
+      }
+    },
+    "featuredAd": {
+      "variants": {
+        "home": {
+          "eyebrow": "Sample campaign",
+          "title": "One book. Fifteen ways to sell it.",
+          "text": "Same ad. Fifteen surfaces. Tap one.",
+          "formats": [
+            {
+              "id": "hoarding",
+              "label": "Hoarding"
+            },
+            {
+              "id": "billboard",
+              "label": "Billboard"
+            },
+            {
+              "id": "unipole",
+              "label": "Unipole"
+            },
+            {
+              "id": "signage-board",
+              "label": "Signage Board"
+            },
+            {
+              "id": "shop-branding",
+              "label": "Shop Branding"
+            },
+            {
+              "id": "bus",
+              "label": "Bus"
+            },
+            {
+              "id": "metro",
+              "label": "Metro"
+            },
+            {
+              "id": "auto-rickshaw",
+              "label": "Auto Rickshaw"
+            },
+            {
+              "id": "e-rickshaw-van",
+              "label": "E-Rickshaw & Van"
+            },
+            {
+              "id": "car",
+              "label": "Car"
+            },
+            {
+              "id": "event-stall",
+              "label": "Event Stall"
+            },
+            {
+              "id": "event",
+              "label": "Event"
+            },
+            {
+              "id": "indoor",
+              "label": "Indoor"
+            },
+            {
+              "id": "outdoor",
+              "label": "Outdoor"
+            },
+            {
+              "id": "pan-india",
+              "label": "Pan India"
+            }
+          ]
+        }
+      }
+    },
+    "ctaBand": {
+      "variants": {
+        "default": {
+          "title": "Ready to put your brand on the map?",
+          "text": "Call or WhatsApp. Quote in one working day."
+        }
+      }
+    },
+    "aboutStory": {
+      "variants": {
+        "default": {
+          "title": "Our story",
+          "paragraphs": [
+            "We started in 2018 with a simple belief: the best advertising is the kind people cannot scroll past. Outdoor media does exactly that. It lives where your customers live, travel and shop.",
+            "Today CPM handles everything from a neighbourhood shop board to hoardings, unipoles, bus stands, metro and vehicle branding, and Pan India rollouts, with the same hands-on attention."
+          ],
+          "image": "street",
+          "eyebrow": "Story",
+          "imageAlt": "Street with outdoor advertising"
+        }
+      }
+    },
+    "aboutValues": {
+      "variants": {
+        "default": {
+          "eyebrow": "Our values",
+          "title": "What we stand on.",
+          "items": [
+            {
+              "title": "Visibility first",
+              "text": "Every site is chosen for how many eyes it truly reaches."
+            },
+            {
+              "title": "Honest execution",
+              "text": "What we plan is what we display, on the date we promise."
+            },
+            {
+              "title": "Built to last",
+              "text": "Strong iron frames, quality flex and regular upkeep."
+            },
+            {
+              "title": "Partner mindset",
+              "text": "Your growth is our best portfolio."
+            }
+          ]
+        }
+      }
+    },
+    "timeline": {
+      "variants": {
+        "default": {
+          "eyebrow": "Journey",
+          "title": "Road so far.",
+          "items": [
+            {
+              "year": "2018",
+              "text": "CPM Advertising Services begins in Ghaziabad."
+            },
+            {
+              "year": "Growth",
+              "text": "Expanded from shop branding to hoardings and unipoles."
+            },
+            {
+              "year": "Transit",
+              "text": "Added bus, metro, auto and e-rickshaw media."
+            },
+            {
+              "year": "Today",
+              "text": "Pan India campaigns, indoor and event branding."
+            }
+          ]
+        }
+      }
+    },
+    "coverageMap": {
+      "variants": {
+        "default": {
+          "base": "Ghaziabad HQ",
+          "regions": [
+            {
+              "name": "North",
+              "cities": [
+                "Delhi NCR",
+                "Ghaziabad",
+                "Noida",
+                "Gurugram",
+                "Lucknow",
+                "Jaipur",
+                "Chandigarh",
+                "Dehradun"
+              ]
+            },
+            {
+              "name": "West",
+              "cities": [
+                "Mumbai",
+                "Pune",
+                "Ahmedabad",
+                "Surat",
+                "Indore"
+              ]
+            },
+            {
+              "name": "South",
+              "cities": [
+                "Bengaluru",
+                "Hyderabad",
+                "Chennai",
+                "Kochi"
+              ]
+            },
+            {
+              "name": "East",
+              "cities": [
+                "Kolkata",
+                "Patna",
+                "Bhubaneswar",
+                "Guwahati"
+              ]
+            }
+          ],
+          "eyebrow": "Where we work",
+          "title": "Cities we can light up.",
+          "note": "Don't see your city? We cover that too. Call us and we will plan it."
+        }
+      }
+    },
+    "contactInfo": {
+      "variants": {
+        "default": {
+          "hours": "Mon – Sat · 10:00 AM – 7:00 PM",
+          "services": [
+            "Hoarding",
+            "Billboard",
+            "Unipole",
+            "Bus Stand",
+            "Bus",
+            "Metro",
+            "Auto / E-Rickshaw",
+            "Car",
+            "Shop Branding",
+            "Event Branding",
+            "Indoor",
+            "Pan India",
+            "Other"
+          ]
+        }
+      }
+    },
+    "portfolioGrid": {
+      "variants": {
+        "default": {
+          "note": "Photos load from /public/portfolio. Drop your real campaign photos there with the file names below (webp). Stock images are used as fallback.",
+          "filters": [
+            "All",
+            "Outdoor",
+            "Transit",
+            "Branding"
+          ]
+        }
+      }
+    },
+    "servicesGrid": {
+      "variants": {
+        "default": {
+          "categories": [
+            {
+              "id": "all",
+              "label": "All"
+            },
+            {
+              "id": "outdoor",
+              "label": "Outdoor"
+            },
+            {
+              "id": "transit",
+              "label": "Transit"
+            },
+            {
+              "id": "branding",
+              "label": "Branding & Events"
+            },
+            {
+              "id": "reach",
+              "label": "Indoor & Pan India"
+            }
+          ]
+        }
+      }
+    },
+    "footer": {
+      "variants": {
+        "default": {
+          "blurb": "Outdoor and transit advertising agency in Indirapuram, Ghaziabad. Since 2018."
+        }
+      }
+    },
+    "ticker": {
+      "variants": {
+        "services": {
+          "source": "services"
+        }
+      }
+    },
+    "locationMap": {
+      "variants": {
+        "default": {
+          "title": "CPM Advertising location"
+        }
+      }
+    },
+    "thankYouNote": {
+      "variants": {
+        "default": {
+          "message": "Your enquiry has been submitted. We will get back to you with a plan and quote within one working day.",
+          "hintStart": "In a hurry? Call ",
+          "hintMiddle": " or write to ",
+          "button": {
+            "label": "Back to home",
+            "href": "/"
+          }
+        }
+      }
+    }
+  }
+}
