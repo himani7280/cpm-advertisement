@@ -10,7 +10,7 @@ const THEMES: Record<string, { bg: string; text: string; accent: string; pill: s
   silver: { bg: "bg-[linear-gradient(135deg,#ffffff_0%,#dfe6f2_60%,#aebbd3_100%)]", text: "text-(--color-navy)", accent: "text-(--color-flame)", pill: "bg-(--color-brand) text-(--color-white)" },
 };
 
-/* Scales with its container via container-query units, so it fits a billboard or a phone. */
+/* Scales with its container. */
 export function AdCreative({ variant }: { variant: string }) {
   const ad = getVariant("adCreative", variant);
   const t = THEMES[variant] ?? THEMES.flame;

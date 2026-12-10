@@ -7,7 +7,7 @@ import { Photo } from "./Photo";
 
 type Item = (typeof PORTFOLIO)[number];
 
-/* Desktop mosaic: every block of 4 tiles one 3x2 rectangle (tall + wide + 2 small); a short last block is stretched to fill its row. */
+/* Desktop mosaic of 4-tile blocks. */
 const desktopSpan = (i: number, total: number) => {
   const start = i - (i % 4);
   const inBlock = Math.min(4, total - start);

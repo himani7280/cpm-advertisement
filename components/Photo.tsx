@@ -5,7 +5,7 @@ import { useState } from "react";
 
 type Props = { src: string; fallback?: string; alt: string; className?: string; sizes?: string; priority?: boolean };
 
-/* Cover image. Tries `src` first (e.g. local /portfolio photo), falls back to `fallback` on error. */
+/* Cover image with a fallback on error. */
 export function Photo({ src, fallback, alt, className = "", sizes = "(min-width:1024px) 50vw, 100vw", priority = false }: Props) {
   const [current, setCurrent] = useState(src);
   return (

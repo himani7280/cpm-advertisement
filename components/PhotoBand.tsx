@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Photo } from "./Photo";
 import { DARK_ZONE, img } from "@/data/data";
 
-/* Full-bleed photo background with a colour wash. Children sit on top. */
+/* Photo background with a colour wash. */
 export function PhotoBand({ image, tint = "from-[#040b1f]/85 via-[#071a4a]/75 to-[#040b1f]/90", className = "", children }: { image: string; tint?: string; className?: string; children: ReactNode }) {
   return (
     <section className={`${DARK_ZONE} relative isolate overflow-hidden ${className}`}>

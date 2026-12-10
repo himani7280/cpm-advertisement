@@ -2,7 +2,7 @@ import { ContactForm } from "./ContactForm";
 import { Reveal } from "./Motion";
 import { SITE, getVariant } from "@/data/data";
 
-/* Contact cards on the left, enquiry form on the right (equal height). */
+/* Contact cards and enquiry form. */
 export function ContactSection({ variant, service }: { variant: string; service?: string }) {
   const { hours } = getVariant("contactInfo", variant);
   const cards = [

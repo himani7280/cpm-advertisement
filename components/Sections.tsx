@@ -17,42 +17,42 @@ import { StatsBand } from "./StatsBand";
 import { ThankYouNote } from "./ThankYouNote";
 import { Ticker } from "./Ticker";
 import { Timeline } from "./Timeline";
-import { getPage, type ComponentName, type PageName } from "@/data/data";
+import { getPage, parseVariantName, type PageName } from "@/data/data";
 
-/* Props every section can receive. Page-specific values (e.g. ?service=) travel in `extra`. */
+/* Props every section receives. */
 type SectionProps = { variant: string; service?: string };
 
-/* Component names used in data.json "pages" → the React component that renders them. */
-const REGISTRY: Partial<Record<ComponentName, ComponentType<SectionProps>>> = {
-  billboardHero: BillboardHero,
-  ticker: Ticker,
-  statsBand: StatsBand,
-  aboutPreview: AboutPreview,
-  servicesPreview: ServicesPreview,
-  featuredAd: FeaturedAd,
-  process: ProcessBand,
-  ctaBand: CtaBand,
-  pageHero: PageHero,
-  aboutStory: AboutStory,
-  aboutValues: AboutValues,
-  timeline: Timeline,
-  servicesGrid: ServicesGrid,
-  portfolioGrid: PortfolioGrid,
-  coverageMap: CoverageMap,
-  contactInfo: ContactSection,
-  locationMap: LocationMap,
-  thankYouNote: ThankYouNote,
+/* Section name to component. */
+const REGISTRY: Record<string, ComponentType<SectionProps>> = {
+  BillboardHero: BillboardHero,
+  Ticker: Ticker,
+  StatsBand: StatsBand,
+  AboutPreview: AboutPreview,
+  ServicesPreview: ServicesPreview,
+  FeaturedAd: FeaturedAd,
+  Process: ProcessBand,
+  CtaBand: CtaBand,
+  PageHero: PageHero,
+  AboutStory: AboutStory,
+  AboutValues: AboutValues,
+  Timeline: Timeline,
+  ServicesGrid: ServicesGrid,
+  PortfolioGrid: PortfolioGrid,
+  CoverageMap: CoverageMap,
+  ContactInfo: ContactSection,
+  LocationMap: LocationMap,
+  ThankYouNote: ThankYouNote,
 };
 
-const isComponentName = (name: string): name is ComponentName => name in REGISTRY;
 
-/* Renders a page from data.json: each section = { key, component, variant }. */
+/* Renders a page from data.json. */
 export function Sections({ page, extra }: { page: PageName; extra?: Omit<SectionProps, "variant"> }) {
   return (
     <>
-      {getPage(page).sections.map(({ key, component, variant }) => {
-        const Component = isComponentName(component) ? REGISTRY[component] : undefined;
-        if (!Component) throw new Error(`Page "${page}": no component registered for "${component}"`);
+      {getPage(page).components.map(({ key, component }) => {
+        const { section, variant } = parseVariantName(component);
+        const Component = REGISTRY[section];
+        if (!Component) throw new Error(`Page "${page}": no component registered for "${section}"`);
         return <Component key={key} variant={variant} {...extra} />;
       })}
     </>

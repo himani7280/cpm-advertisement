@@ -1,32 +1,62 @@
 import raw from "./data.json";
 
-/* ───────── Content (data.json: site, nav, images, services, portfolio + components → variants) ───────── */
+/* ───────── Content (data.json) ───────── */
 
-export const SITE = raw.site;
-export const NAV = raw.nav;
-export const SERVICES = raw.services;
-export const PORTFOLIO = raw.portfolio;
+const template = raw.Cpm;
+const sections: Record<string, { variants: Record<string, unknown> }> = template.sections;
+const pages = template.templateComponents["template-1"].pages;
 
-type Components = typeof raw.components;
-export type ComponentName = keyof Components;
-type VariantOf<C extends ComponentName> = Components[C]["variants"][keyof Components[C]["variants"]];
+export const SITE = raw.components.site;
+export const NAV = raw.components.nav;
+export const FOOTER = raw.components.footer;
+export const SERVICES = template.sections.Services.variants.CpmServices1.items;
+export const PORTFOLIO = template.sections.Portfolio.variants.CpmPortfolio1.items;
+export const fonts = template.fonts;
 
-/* getVariant("pageHero", "about") → the "about" variant of the pageHero component */
-export const getVariant = <C extends ComponentName>(component: C, variant: string): VariantOf<C> => {
-  const variants: Record<string, unknown> = raw.components[component].variants;
-  const found = variants[variant];
+type Sections = typeof template.sections;
+type SectionKey = keyof Sections;
+type VariantOf<S extends SectionKey> = Sections[S]["variants"][keyof Sections[S]["variants"]];
+export type ComponentName = "footer" | { [K in SectionKey]: Uncapitalize<K> }[SectionKey];
+
+const capitalize = (word: string) => word[0].toUpperCase() + word.slice(1);
+
+/* Variant name = "Cpm" + Section + Variant ("default" becomes "1"). */
+export const variantName = (component: string, variant: string) =>
+  "Cpm" + capitalize(component) + (variant === "default" ? "1" : capitalize(variant));
+
+/* getVariant("pageHero", "about") returns that variant's data. */
+export function getVariant(component: "footer", variant?: string): typeof raw.components.footer;
+export function getVariant<C extends ComponentName>(component: C, variant: string): VariantOf<Extract<SectionKey, Capitalize<C>>>;
+export function getVariant(component: string, variant = "default"): unknown {
+  if (component === "footer") return raw.components.footer;
+  const found = sections[capitalize(component)]?.variants[variantName(component, variant)];
   if (found === undefined) throw new Error(`Unknown variant "${variant}" for component "${component}"`);
-  return found as VariantOf<C>; // the one boundary cast: names come from JSON strings
+  return found; // checked at runtime
+}
+
+/* A page is a list of { key, component }. */
+export type PageName = keyof typeof pages;
+export const getPage = (name: PageName) => pages[name];
+
+/* Variant name to { section, variant }. */
+const VARIANT_INDEX = new Map(
+  Object.entries(sections).flatMap(([section, { variants }]) =>
+    Object.keys(variants).map((name) => {
+      const rest = name.slice(3 + section.length);
+      return [name, { section, variant: rest === "1" ? "default" : rest[0].toLowerCase() + rest.slice(1) }] as const;
+    }),
+  ),
+);
+
+export const parseVariantName = (name: string) => {
+  const found = VARIANT_INDEX.get(name);
+  if (!found) throw new Error(`Unknown component variant "${name}"`);
+  return found;
 };
 
-/* Pages are lists of sections: { key, component, variant } */
-export type PageName = keyof typeof raw.pages;
-export type Section = { key: string; component: string; variant: string };
-export const getPage = (name: PageName) => raw.pages[name];
+const IMAGE_IDS: Record<string, string> = raw.components.images;
 
-const IMAGE_IDS: Record<string, string> = raw.images;
-
-/* Resolve an image key to an Unsplash URL, or a local /public path */
+/* Image key to an Unsplash URL or a local path. */
 export const img = (key: string, w = 1600) => {
   const id = IMAGE_IDS[key] ?? IMAGE_IDS.bb1;
   if (id.startsWith("/")) return id;
@@ -37,8 +67,7 @@ export const WHATSAPP = (text: string) => `https://wa.me/${SITE.phoneIntl}?text=
 
 /* ───────── Theme (colour tones, zones, section heading) ───────── */
 
-/* "Poster Pop" colour system. One role per colour, reused by every component.
-   Blue = Outdoor · Orange = Transit · Pink = Branding · Violet = Indoor / Pan India · Yellow = action */
+/* Colour tones per category. */
 export type Tone = { chip: string; solid: string; wash: string; text: string };
 
 export const CATEGORY_TONE: Record<string, Tone> = {
@@ -56,7 +85,7 @@ export const PORTFOLIO_TONE: Record<string, Tone> = {
   All: CATEGORY_TONE.all,
 };
 
-/* Cycle used for numbered steps, values, stats */
+/* Colour cycle for steps, values and stats. */
 export const CYCLE = [
   { solid: "bg-(--color-brand) text-(--color-white)", text: "text-(--color-brand)", light: "text-(--color-sky)" },
   { solid: "bg-(--color-flame) text-(--color-white)", text: "text-(--color-flame)", light: "text-[#ff8a4d]" },
@@ -65,9 +94,9 @@ export const CYCLE = [
 ] as const;
 export const cycle = (i: number) => CYCLE[i % CYCLE.length];
 
-/* One size for every section heading (banners excluded) */
+/* Shared section heading size. */
 export const SECTION_HEADING = "font-(family-name:--font-display) text-3xl font-extrabold uppercase leading-[0.98] text-(--color-white) sm:text-4xl lg:text-5xl";
 
-/* Colour zones: sections that sit on photos redefine the palette tokens. */
+/* Colour zones for sections on photos. */
 export const DARK_ZONE = "[--color-ink:#040b1f] [--color-navy:#071a4a] [--color-white:#fff] [--color-silver:#dfe6f2] [--color-sky:#2fa8ff] text-(--color-silver)!";
 export const BLUE_ZONE = "[--color-ink:#0a1fa8] [--color-navy:#0d2bd1] [--color-white:#fff] [--color-silver:#e6ecff] [--color-sky:#9fd8ff] text-(--color-silver)!";

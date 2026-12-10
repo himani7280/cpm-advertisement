@@ -7,7 +7,7 @@ import { Photo } from "./Photo";
 
 export type ServiceItem = (typeof SERVICES)[number];
 
-/* Image-led tile: the photo does the talking, text is just a title. Description appears on hover. */
+/* Image tile, description on hover. */
 export function ServiceCard({ s, index }: { s: ServiceItem; index: number }) {
   const reduce = useReducedMotion();
   const px = useMotionValue(0);

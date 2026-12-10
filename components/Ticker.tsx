@@ -1,7 +1,7 @@
 import { Marquee } from "./Motion";
 import { SERVICES, getVariant } from "@/data/data";
 
-/* Amber scrolling strip. The variant says where the words come from. */
+/* Amber scrolling strip. */
 export function Ticker({ variant }: { variant: string }) {
   const { source } = getVariant("ticker", variant);
   const items = source === "services" ? SERVICES.map((s) => s.title) : [];
