@@ -79,6 +79,11 @@ export function Footer({ variant = "default" }: { variant?: string }) {
           Powered by{" "}
           <a href="https://lestow.com" target="_blank" rel="noopener noreferrer" className="font-bold text-(--color-amber) transition-colors hover:text-(--color-white)">Lestow</a>
         </p>
+        <p className="mt-1 text-[10px] text-(--color-silver)/40">
+          Indoor advertising photo:{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Westend_Mall,_Aundh,_Pune.jpg" target="_blank" rel="noopener noreferrer" className="underline">DesiBoy101</a>
+          {" "}(<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" className="underline">CC BY 4.0</a>)
+        </p>
       </div>
     </footer>
   );

@@ -340,16 +340,16 @@
             ],
             "photos": [
               {
-                "image": "bb1",
-                "alt": "Hoardings by the road"
+                "image": "about_main",
+                "alt": "Highway billboard on a busy road"
               },
               {
-                "image": "metro2",
-                "alt": "Metro commuters"
+                "image": "about_top",
+                "alt": "Billboards on city buildings"
               },
               {
-                "image": "rick3",
-                "alt": "Auto rickshaw"
+                "image": "about_bottom",
+                "alt": "Metro train ad wraps"
               }
             ],
             "cta": {
@@ -770,13 +770,13 @@
               },
               {
                 "id": "metro",
-                "title": "Metro Advertising",
+                "title": "Street Advertising",
                 "category": "transit",
                 "image": "svc_metro",
-                "text": "Trains, stations and concourses with a daily, loyal commuter audience.",
+                "text": "Roadside units, pole kiosks and street-level displays seen by crowds every day.",
                 "tags": [
-                  "Stations",
-                  "Train wraps"
+                  "Pole kiosks",
+                  "Roadside"
                 ]
               },
               {
@@ -836,20 +836,20 @@
               },
               {
                 "id": "event",
-                "title": "Event Advertising",
-                "category": "branding",
+                "title": "Unipole Advertising",
+                "category": "outdoor",
                 "image": "svc_event",
-                "text": "Gates, banners, stages and on-ground visibility for launches and shows.",
+                "text": "Tall single-pole displays on busy roads and junctions for maximum street-level reach.",
                 "tags": [
-                  "Launches",
-                  "On-ground"
+                  "Junctions",
+                  "Roadside"
                 ]
               },
               {
                 "id": "indoor",
                 "title": "Indoor Advertising",
                 "category": "reach",
-                "image": "metro3",
+                "image": "svc_indoor",
                 "text": "Malls, offices, societies and lifts: ads inside the places people spend time.",
                 "tags": [
                   "Malls",
@@ -884,10 +884,10 @@
                 "size": "wide"
               },
               {
-                "title": "Bus Shelter Panels",
-                "type": "Outdoor",
+                "title": "Bus Advertising",
+                "type": "Transit",
                 "place": "Bus stand",
-                "local": "bus-shelter.webp",
+                "local": "bus-advertising.webp",
                 "image": "busStop",
                 "size": "normal"
               },
@@ -900,10 +900,10 @@
                 "size": "tall"
               },
               {
-                "title": "Full Bus Wrap",
-                "type": "Transit",
-                "place": "City routes",
-                "local": "bus-wrap.webp",
+                "title": "LED Facade Display",
+                "type": "Outdoor",
+                "place": "Mall frontage",
+                "local": "led-facade.webp",
                 "image": "bus1",
                 "size": "wide"
               },
@@ -932,10 +932,10 @@
                 "size": "wide"
               },
               {
-                "title": "Expo Stall Branding",
+                "title": "Mall Branding",
                 "type": "Branding",
-                "place": "Exhibition hall",
-                "local": "event-stall.webp",
+                "place": "Shopping mall",
+                "local": "mall-branding.webp",
                 "image": "neon3",
                 "size": "tall"
               },
@@ -950,7 +950,7 @@
               {
                 "title": "Pole Kiosk Avenue",
                 "type": "Outdoor",
-                "place": "Metro corridor",
+                "place": "Flyover road",
                 "local": "pole-kiosks.webp",
                 "image": "metro2",
                 "size": "wide"
@@ -1032,7 +1032,7 @@
       "bb2": "1740863928815-342b4841d4bf",
       "bb3": "1677948008579-3c963e0fe11a",
       "bb4": "1762805020224-ddc2380fa0a5",
-      "busStop": "1763415296619-ffd5c62e6e74",
+      "busStop": "/photos/bus-shelter.webp",
       "busStop2": "1640558817252-f6139cbd2853",
       "rick1": "1592639296346-560c37a0f711",
       "rick2": "1760818859899-601cbb015261",
@@ -1061,7 +1061,11 @@
       "svc_shop_branding": "/photos/shop-branding.webp",
       "svc_event_stall": "/photos/event-stall.webp",
       "svc_event": "/photos/event-campaign.webp",
-      "svc_pan_india": "/photos/pan-india.webp"
+      "svc_pan_india": "/photos/pan-india.webp",
+      "svc_indoor": "/photos/indoor-mall.webp",
+      "about_main": "/photos/about-main.webp",
+      "about_top": "/photos/about-top.webp",
+      "about_bottom": "/photos/about-bottom.webp"
     }
   }
 }
